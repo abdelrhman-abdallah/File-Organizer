@@ -7,6 +7,7 @@ A lightweight Python utility that auto-sorts files in a target directory (defaul
 - **Target directory**: configured via  
   ```python
   directory = os.path.join(os.path.expanduser("~"), "Downloads")
+  ```
 
 ## 📝 Logging & Error Handling
 Console output at INFO+; full detail written to file_organizer.log in the target directory.
